@@ -128,6 +128,7 @@ const portfolioData = {
       featured: true,
       featuredLabel: "Featured Flutter App",
       category: "flutter",
+      statusNote: "Private Commercial Codebase · Available for Acquisition",
       description:
         "An Egyptian home services marketplace where customers can discover services and manage bookings, with separate workspaces for professionals and administrators.",
       highlights: [
@@ -187,10 +188,20 @@ const portfolioData = {
           alt: "FIXO My Orders list showing active bookings and live tracking in dark mode"
         }
       ],
-      urls: {
-        demo: "https://fixo-web-blue.vercel.app/",
-        github: "https://github.com/gamal6507-ops/Fixo_Home_Services"
-      },
+      urls: [
+        {
+          label: "Web Demo",
+          url: "https://fixo-web-blue.vercel.app/",
+          icon: "external",
+          primary: true
+        },
+        {
+          label: "Request License / Buy",
+          url: "https://www.linkedin.com/in/ahmed-gamal-saeed-717b54450/",
+          icon: "linkedin",
+          primary: false
+        }
+      ],
       tags: ["Flutter", "NestJS", "PostgreSQL", "Riverpod"]
     },
     {

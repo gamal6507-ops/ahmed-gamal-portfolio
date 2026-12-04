@@ -10,7 +10,7 @@ Personal software engineering portfolio showcasing cross-platform **Flutter & Da
 
 | Project | Platform | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **FIXO · Home Services** | Flutter Mobile & Web | Bilingual (English & Arabic RTL) Egyptian home-services marketplace with customer, professional, and admin flows backed by NestJS & PostgreSQL. | [Web Demo](https://fixo-web-blue.vercel.app/) · [GitHub](https://github.com/gamal6507-ops/Fixo_Home_Services) |
+| **FIXO · Home Services** | Flutter Mobile & Web | Bilingual (English & Arabic RTL) Egyptian home-services marketplace with customer, professional, and admin flows backed by NestJS & PostgreSQL. | [Web Demo](https://fixo-web-blue.vercel.app/) · Private Commercial Codebase |
 | **Twilight Perfume Store** | Responsive Web | Arabic RTL perfume storefront built with Next.js, React, TypeScript, and Supabase with filterable catalog, persistent cart, checkout, and order tracking. | [Live Website](https://twilight-perfume-store-five.vercel.app/) |
 | **Tawsela · توصيلة** | Flutter Mobile & Web | Arabic ride-booking application for Egypt with interactive map pickup/destination selection and driver trip workflows on Firebase. | [Web Demo](https://tawsela-kappa.vercel.app/) · [GitHub](https://github.com/gamal6507-ops/Tawsela) |
 | **Verve Store** | Flutter Mobile & Web | Bilingual multi-category e-commerce application with product discovery, favorites, cart, customer accounts, and Node.js order API checkout. | [Web Demo](https://verve-store-delta.vercel.app/) · [GitHub](https://github.com/gamal6507-ops/E-Commerce-App) |
